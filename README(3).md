@@ -2,7 +2,7 @@
 
 ## Student
 
-**Name:** Aswin
+**Name:** Ramya J
 
 ## Objective
 
